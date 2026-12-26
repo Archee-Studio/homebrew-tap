@@ -2,6 +2,8 @@
 
 What `brew install archee-studio/tap/...` reads.
 
+We build the agents that build the machines that build the world, so that more people get to build and more places get the pump. Its part: the tools come to the person, in one line.
+
 | Path | Holds |
 | --- | --- |
 | `Formula` | one file for each command, such as `vellum.rb` |
@@ -13,3 +15,11 @@ What `brew install archee-studio/tap/...` reads.
 - A `.gitkeep` leaves with the first real file in its folder.
 - Commits and pull request titles read `type(scope): what changed`.
 - Commits, pull requests and issues credit people only.
+
+## Around it
+
+| Repository | How it connects |
+| --- | --- |
+| [archee-studio](https://github.com/Archee-Studio/archee-studio) | `archee`, the app and the command |
+| arc | the language and its command |
+| [vellum](https://github.com/Archee-Studio/vellum) | `vellum`, the drawing engine |
