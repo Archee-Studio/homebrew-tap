@@ -2,16 +2,16 @@
 
 ## Why does engineering software take all afternoon to install?
 
-The first releases are on their way. Then each one is a single line:
-
 ```sh
-brew install archee-studio/tap/archee
-brew install archee-studio/tap/vellum
+brew install archee-studio/tap/arc
 ```
+
+`archee` and `vellum` are on their way, and each will be one line too.
 
 | | |
 | --- | --- |
 | [archee](https://github.com/Archee-Studio/archee-studio) | The open source mechanical agent. |
+| [arc](https://github.com/Archee-Studio/arc) | The language for machines, with the command that checks and draws them. |
 | [vellum](https://github.com/Archee-Studio/vellum) | The headless AutoCAD agents love, written in Blood. |
 
 ## The tools should come to you.
