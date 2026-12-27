@@ -6,7 +6,7 @@ We build the agents that build the machines that build the world, so that more p
 
 | Path | Holds |
 | --- | --- |
-| `Formula` | one file for each command, such as `vellum.rb` |
+| `Formula` | one file for each command, such as `cadaver.rb` |
 | `Casks` | one file for each Mac app |
 | `.github/workflows/update.yml` | takes `arc.rb` from the newest release, installs it on Mac and Linux, and saves it only if the tool works |
 
@@ -26,4 +26,4 @@ We build the agents that build the machines that build the world, so that more p
 | [archee-studio](https://github.com/Archee-Studio/archee-studio) | `archee`, the app and the command |
 | [arc](https://github.com/Archee-Studio/arc) | writes `arc.rb` in each release |
 | [scoop-bucket](https://github.com/Archee-Studio/scoop-bucket) | the same for Windows |
-| [vellum](https://github.com/Archee-Studio/vellum) | `vellum`, the drawing engine |
+| [cadaver](https://github.com/Archee-Studio/cadaver) | `cadaver`, the drawing engine |
