@@ -8,8 +8,11 @@ We build the agents that build the machines that build the world, so that more p
 | --- | --- |
 | `Formula` | one file for each command, such as `vellum.rb` |
 | `Casks` | one file for each Mac app |
+| `.github/workflows/update.yml` | takes `arc.rb` from the newest release, installs it on Mac and Linux, and saves it only if the tool works |
 
 - Releases write the files in `Formula` and `Casks`. To change one, change the release that writes it.
+- `update` runs every six hours. After a release, start it by hand: `gh workflow run update -R Archee-Studio/homebrew-tap`.
+- GitHub stops the timer when nothing changes here for 60 days. Starting `update` by hand still works, and the Actions page turns the timer back on.
 - A formula names one version, and the checksum of every file it downloads.
 - Add a tool to the README only when its repository is public.
 - A `.gitkeep` leaves with the first real file in its folder.
@@ -21,5 +24,6 @@ We build the agents that build the machines that build the world, so that more p
 | Repository | How it connects |
 | --- | --- |
 | [archee-studio](https://github.com/Archee-Studio/archee-studio) | `archee`, the app and the command |
-| arc | the language and its command |
+| [arc](https://github.com/Archee-Studio/arc) | writes `arc.rb` in each release |
+| [scoop-bucket](https://github.com/Archee-Studio/scoop-bucket) | the same for Windows |
 | [vellum](https://github.com/Archee-Studio/vellum) | `vellum`, the drawing engine |
