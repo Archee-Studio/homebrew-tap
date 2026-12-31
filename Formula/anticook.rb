@@ -1,28 +1,28 @@
 class Anticook < Formula
   desc "Runs Claude Code, Codex and Antigravity on the account that goes stale first"
   homepage "https://github.com/Archee-Studio/anticook"
-  version "0.1.1"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Archee-Studio/anticook/releases/download/v0.1.1/anticook-0.1.1-macos-arm64.tar.gz"
-      sha256 "a14191982c9eb59ccaaa34a86bb9f46e3fdd24ec1bbf75a984e8935754f1fbd4"
+      url "https://github.com/Archee-Studio/anticook/releases/download/v0.2.1/anticook-0.2.1-macos-arm64.tar.gz"
+      sha256 "34297d74e8876e994ff88c4652f21b86d29792068fe5a8c8b9844bc2f6756468"
     end
     on_intel do
-      url "https://github.com/Archee-Studio/anticook/releases/download/v0.1.1/anticook-0.1.1-macos-x86_64.tar.gz"
-      sha256 "77a6146fad15cc159f25124d366d63036dd83a038c31e3d4d624bd512870b0a1"
+      url "https://github.com/Archee-Studio/anticook/releases/download/v0.2.1/anticook-0.2.1-macos-x86_64.tar.gz"
+      sha256 "d622be229b21c39fb415cdcbdeb3260c3a9859f0598d1db270f35c4b91c57f9e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Archee-Studio/anticook/releases/download/v0.1.1/anticook-0.1.1-linux-x86_64.tar.gz"
-      sha256 "969a543895bcc509656c36f49f081ea6c6039cbf0e3aaaaacdaa134372223edf"
+      url "https://github.com/Archee-Studio/anticook/releases/download/v0.2.1/anticook-0.2.1-linux-x86_64.tar.gz"
+      sha256 "3bed729864b13cbb0cf45abbe3b963257daf72dccc877405b9a89ee189b0f2ab"
     end
     on_arm do
-      url "https://github.com/Archee-Studio/anticook/releases/download/v0.1.1/anticook-0.1.1-linux-arm64.tar.gz"
-      sha256 "e05f8296b442ad83c3fda500f34aa42e8804b3cbbd1656249f260c996fcd3c96"
+      url "https://github.com/Archee-Studio/anticook/releases/download/v0.2.1/anticook-0.2.1-linux-arm64.tar.gz"
+      sha256 "1275f2217b53c00ecb54794ddd755266fe352875d7e5680be6d5d4b7a6302773"
     end
   end
 
@@ -33,6 +33,6 @@ class Anticook < Formula
   end
 
   test do
-    assert_match "cook 0.1.1", shell_output("#{bin}/cook --version")
+    assert_match "cook 0.2.1", shell_output("#{bin}/cook --version")
   end
 end
