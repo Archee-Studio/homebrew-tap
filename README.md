@@ -13,6 +13,7 @@ brew install archee-studio/tap/arc
 | [archee](https://github.com/Archee-Studio/archee-studio) | The open source mechanical agent. |
 | [arc](https://github.com/Archee-Studio/arc) | The language for machines, with the command that checks and draws them. |
 | [cadaver](https://github.com/Archee-Studio/cadaver) | The headless AutoCAD agents love, written in Blood. |
+| [anticook](https://github.com/Archee-Studio/anticook) | Cooks your quota before it goes stale. |
 
 ## The tools should come to you.
 
