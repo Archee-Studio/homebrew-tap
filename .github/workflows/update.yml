@@ -16,9 +16,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        tool: [arc, anticook, cadaver]
+        include:
+          - { tool: arc, repo: Archee-Studio/arc, asset: arc.rb, prerelease: false }
+          - { tool: anticook, repo: Archee-Studio/anticook, asset: anticook.rb, prerelease: false }
+          - { tool: cadaver, repo: Archee-Studio/cadaver, asset: cadaver.rb, prerelease: true }
     permissions:
       contents: write
-    uses: ./.github/workflows/tool.yml
+    uses: Archee-Studio/.github/.github/workflows/tap-update.yml@main
     with:
       tool: ${{ matrix.tool }}
+      repo: ${{ matrix.repo }}
+      kind: homebrew
+      asset: ${{ matrix.asset }}
+      prerelease: ${{ matrix.prerelease }}
+      commit_name: ${{ vars.COMMIT_NAME }}
+      commit_email: ${{ vars.COMMIT_EMAIL }}
