@@ -1,24 +1,24 @@
 class Cadaver < Formula
   desc "Opens, changes and plots DWG and DXF drawings without a window"
   homepage "https://github.com/Archee-Studio/cadaver"
-  version "0.0.4"
+  version "0.0.5"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Archee-Studio/cadaver/releases/download/v0.0.4/cadaver-0.0.4-macos-arm64.tar.gz"
-      sha256 "a87422011ed5d5df2a1ceaa722b60943777978a99bd2a5b14390b5c437919395"
+      url "https://github.com/Archee-Studio/cadaver/releases/download/v0.0.5/cadaver-0.0.5-macos-arm64.tar.gz"
+      sha256 "690cd721ff4e5d850e6b062402d90862ceb49c483e49e210832b31b8d5a47940"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Archee-Studio/cadaver/releases/download/v0.0.4/cadaver-0.0.4-linux-x86_64.tar.gz"
-      sha256 "8d0b1e1ab6e6d2b0fba02654bc636d4cb77ca853e648a8d856475980fa72d317"
+      url "https://github.com/Archee-Studio/cadaver/releases/download/v0.0.5/cadaver-0.0.5-linux-x86_64.tar.gz"
+      sha256 "d2d8308b9b030f6194444f9be6805e8ae45452a1031bfb94d34d3865c98c44fd"
     end
     on_arm do
-      url "https://github.com/Archee-Studio/cadaver/releases/download/v0.0.4/cadaver-0.0.4-linux-arm64.tar.gz"
-      sha256 "ca3c4f1d5ee19dda56ee746227d26d2cf269602e7497c02070b3610f8bd89905"
+      url "https://github.com/Archee-Studio/cadaver/releases/download/v0.0.5/cadaver-0.0.5-linux-arm64.tar.gz"
+      sha256 "ea470dce391c047cf3ddf4e4a7dabe67f4abea7ecdf69266e393d22d34f00942"
     end
   end
 
@@ -28,7 +28,7 @@ class Cadaver < Formula
   end
 
   test do
-    assert_match "cadaver 0.0.4", shell_output("#{bin}/cadaver --version")
+    assert_match "cadaver 0.0.5", shell_output("#{bin}/cadaver --version")
     (testpath/"in.dxf").write <<~DXF
       0
       SECTION
