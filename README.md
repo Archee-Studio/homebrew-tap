@@ -4,9 +4,8 @@
 
 ```sh
 brew install archee-studio/tap/arc
+brew install archee-studio/tap/cadaver
 ```
-
-`archee` and `cadaver` are on their way, and each will be one line too.
 
 | | |
 | --- | --- |

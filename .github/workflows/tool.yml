@@ -19,7 +19,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: gh release download --repo "Archee-Studio/$TOOL" --pattern "$TOOL.rb" --dir new
+      - run: |
+          repo="Archee-Studio/$TOOL"
+          tag=()
+          if [[ "$TOOL" == cadaver ]]; then
+            tag=("$(gh release list --repo "$repo" --exclude-drafts --limit 1 --json tagName --jq '.[0].tagName')")
+            test -n "${tag[0]}"
+          fi
+          gh release download "${tag[@]}" --repo "$repo" --pattern "$TOOL.rb" --dir new
         env:
           GH_TOKEN: ${{ github.token }}
       - id: compare
